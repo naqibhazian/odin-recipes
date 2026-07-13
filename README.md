@@ -1,12 +1,12 @@
 # odin-recipes
 
 # Introduction 
- Basic recipes website only using HTML. First The Odin Projct assignment. 
+ Basic recipes website only using HTML. First The Odin Project assignment. 
 
- #Skills Learnt 
-GIT commands 
-Set up HTML boilerplate
-File structure 
+#Skills learnt 
+- GIT commands 
+- Set up HTML boilerplate
+- File structure 
 
-# live project 
+# Live project 
 https://naqibhazian.github.io/odin-recipes/
